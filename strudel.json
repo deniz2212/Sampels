@@ -1,0 +1,8 @@
+{
+  "_base": "https://raw.githubusercontent.com/DEIN-USERNAME/strudel-samples/main/",
+  "kick": [
+    "kicks/kick1.wav",
+    "kicks/kick2.wav"
+  ],
+  "snare": "snares/snare1.wav"
+}
